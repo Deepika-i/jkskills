@@ -1,0 +1,31 @@
+// All site content lives here, so it is easy to edit (and later replaced by Django/MongoDB data).
+export const COURSES = [
+['basic-computer','Basics of Computer','Fundamentals','Beginner','2 months',60000,'fa-laptop','Start from zero: computer fundamentals plus the Microsoft Office tools every workplace uses.',['Fundamentals of Computer','Microsoft Word','Microsoft PowerPoint','Microsoft Excel']],
+['digital-marketing','Digital Marketing','Marketing','Beginner','6 months',60000,'fa-bullhorn','Learn to grow brands online with search, social media and paid campaigns.',['SEO (Search Engine Optimization)','SEM (Search Engine Marketing)','SMO (Social Media Optimization)','SMM (Social Media Marketing)']],
+['web-development','Web Development','Web','Beginner','15 months',15000,'fa-code','Build complete, responsive websites from HTML and CSS through to dynamic pages.',['HTML / CSS','Javascript','PHP','Web Development Tools']],
+['data-science','Data Science','Data & AI','Intermediate','6 months',60000,'fa-bar-chart','Turn raw data into decisions with Python, visualization and machine learning.',['Python for Data Science','Data Visualization','Machine Learning','Data Analysis Projects']],
+['core-languages','Core Language Courses','Programming','Beginner','2 months',60000,'fa-terminal','Strong programming foundations in the languages that power modern software.',['Core Python','C Language','C++','Core Java']],
+['sql','SQL Course','Database','Beginner','2 months',60000,'fa-database','Design, query and manage relational databases with confidence.',['Database Basics','SQL Queries and Joins','Functions and Subqueries','Database Design']],
+['oracle','Oracle Course','Database','Intermediate','2 months',60000,'fa-server','Work with enterprise-grade Oracle databases, from SQL to PL/SQL.',['Oracle Architecture','SQL in Oracle','PL/SQL Programming','Backup and Tuning']],
+['informatica','Informatica Course','Data & AI','Intermediate','2 months',60000,'fa-exchange','Learn ETL and data integration with Informatica PowerCenter.',['ETL Concepts','Mappings and Transformations','Workflows and Sessions','Data Warehousing']],
+['artificial-intelligence','Artificial Intelligence','Data & AI','Advanced','2 months',60000,'fa-microchip','Understand AI, neural networks and how to build intelligent applications.',['AI Fundamentals','Machine Learning Basics','Neural Networks','AI Mini Project']],
+['dot-net','Dot Net Course','Programming','Intermediate','2 months',60000,'fa-windows','Create desktop and web applications with C# and the .NET framework.',['C# Fundamentals','OOP in .NET','ASP.NET Web Apps','ADO.NET and Databases']],
+['dsa','Data Structure and Algorithms','Programming','Intermediate','2 months',60000,'fa-sitemap','Sharpen problem solving and get ready for technical interviews.',['Arrays and Strings','Stacks, Queues, Linked Lists','Trees and Graphs','Sorting and Searching']],
+['cloud-computing','Cloud Computing Course','Cloud','Intermediate','2 months',60000,'fa-cloud','Deploy and manage applications on the cloud with confidence.',['Cloud Fundamentals','Virtual Machines and Storage','Networking and Security','Deploying Applications']]
+].map(c => ({ id: c[0], t: c[1], cat: c[2], lvl: c[3], dur: c[4], fee: c[5], ic: c[6], s: c[7], topics: c[8] }));
+
+export const CATS = [['Fundamentals','fa-laptop'],['Programming','fa-terminal'],['Web','fa-code'],['Data & AI','fa-bar-chart'],['Marketing','fa-bullhorn'],['Database','fa-database'],['Cloud','fa-cloud']];
+
+export const FACULTY = [['Rohit Sharma','Senior Trainer, Programming'],['Neha Verma','Lead Trainer, Digital Marketing'],['Amit Singh','Trainer, Data & Databases'],['Priya Kapoor','Trainer, Web Development']];
+
+export const INSTRUCTOR = { Fundamentals: 3, Programming: 0, Web: 3, 'Data & AI': 2, Marketing: 1, Database: 2, Cloud: 0 };
+
+export const FEATURES = [['fa-book','25+ Course Modules','A wide catalogue from basics to advanced.'],['fa-briefcase','Internship Opportunities','Real exposure with partner companies.'],['fa-code-fork','Live Projects','Build projects you can show employers.'],['fa-user','Experienced Trainers','Trainers with 10 years of experience.'],['fa-thumbs-up','Placement Assistance','Job assistance with our partner companies.'],['fa-cogs','Hands-on Practice','A complete, practical learning approach.']];
+
+export const TESTI = [['Anjali S.','Web Development Student','The trainers explain every concept patiently and we built real projects. I felt job-ready by the end.'],['Rahul K.','Data Science Student','Hands-on classes and project work made machine learning finally click for me.'],['Simran P.','Digital Marketing Student','From zero knowledge to running live campaigns. The placement support was a big help.']];
+
+export const SERVICES = {
+  thesis: { t: 'Thesis Writing Services', ic: 'fa-pencil', intro: 'Expert guidance for research scholars, from choosing a topic to the final submission.', pts: [['fa-search','Topic Selection','Find a research problem that is relevant and achievable.'],['fa-file-text-o','Synopsis and Proposal','Clear, well-structured research proposals.'],['fa-bar-chart','Data Analysis','Statistical analysis and interpretation of results.'],['fa-check-square-o','Review and Formatting','Proofreading, referencing and university-format checks.']] },
+  charity: { t: 'Charitable Education', ic: 'fa-heart', intro: 'JKSkillhub Charitable Educational Foundation helps deserving students learn skills that change their future.', pts: [['fa-graduation-cap','Free and Subsidised Courses','Skill training for students from low-income families.'],['fa-laptop','Computer Literacy Drives','Bringing digital skills to communities.'],['fa-users','Mentorship','Career guidance from our trainers.'],['fa-hand-peace-o','Volunteer and Donate','Support a student and share the gift of education.']] },
+  immigration: { t: 'Canadian Immigration', ic: 'fa-plane', intro: 'Honest, step-by-step support for students and professionals planning a move to Canada.', pts: [['fa-id-card-o','Eligibility Check','Understand which program suits your profile.'],['fa-folder-open-o','Documentation','Help preparing and verifying your application.'],['fa-university','Study Permits','Guidance on colleges and student visas.'],['fa-comments-o','Counselling','One-to-one sessions before you apply.']] }
+};
